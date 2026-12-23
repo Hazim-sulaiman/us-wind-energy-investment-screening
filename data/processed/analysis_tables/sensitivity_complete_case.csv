@@ -1,0 +1,9 @@
+metric,raw_metric_specific,complete_case_subset,difference
+Turbines installed in 2021,4713.0,2209.0,-2504.0
+California turbines,6065.0,3536.0,-2529.0
+California share of turbines (%),8.565416337137046,5.484041068271348,-3.081375268865698
+Age ≥20 share of known-year turbines (%),8.249875347246954,5.256056329290611,-2.9938190179563433
+Known capacity (MW),128273.759,128094.30900000001,-179.4499999999971
+GE Wind share of known-manufacturer count (%),44.7105941566413,45.14873290114458,0.43813874450327717
+Vestas share of known-manufacturer count (%),24.949361649889518,25.058159372188964,0.10879772229944606
+Siemens Gamesa family share of known-manufacturer count (%),15.582801374907932,15.734048822854307,0.1512474479463748

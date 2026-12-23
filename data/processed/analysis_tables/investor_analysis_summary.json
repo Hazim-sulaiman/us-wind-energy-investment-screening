@@ -1,0 +1,35 @@
+{
+  "reference_year": 2021,
+  "turbines": 70808,
+  "known_year_turbines": 70195,
+  "known_capacity_mw": 128273.76,
+  "capacity_coverage_pct": 92.26,
+  "peak_installation_count_year": 2012,
+  "peak_installation_count": 6768,
+  "peak_known_capacity_year": 2020,
+  "peak_known_capacity_mw": 17286.53,
+  "top5_state_share_of_turbines_pct": 54.34,
+  "top5_state_share_of_known_capacity_pct": 54.44,
+  "state_hhi_turbine_count": 955.0,
+  "manufacturer_family_hhi_known_count": 2894.5,
+  "top3_manufacturer_family_share_known_capacity_pct": 87.12,
+  "median_age_at_2021": 9.0,
+  "age_15_plus_turbines": 10728,
+  "age_20_plus_turbines": 5791,
+  "deployment_screen_top5": [
+    "IA",
+    "TX",
+    "OK",
+    "KS",
+    "IL"
+  ],
+  "repowering_screen_top5": [
+    "CA",
+    "WA",
+    "TX",
+    "IA",
+    "MN"
+  ],
+  "largest_state_by_known_capacity": "TX",
+  "largest_manufacturer_family_by_known_capacity": "GE Wind"
+}

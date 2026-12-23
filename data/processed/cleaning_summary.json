@@ -1,0 +1,69 @@
+{
+  "reference_year": 2021,
+  "raw_rows": 70808,
+  "analysis_rows": 70808,
+  "analysis_columns": 60,
+  "supplied_clean_rows": 64478,
+  "core_complete_rows": 64478,
+  "rows_excluded_from_supplied_clean": 6330,
+  "eligibility": {
+    "eligible_deployment_count": {
+      "rows": 70195,
+      "pct_of_raw": 99.13
+    },
+    "eligible_capacity": {
+      "rows": 65328,
+      "pct_of_raw": 92.26
+    },
+    "eligible_manufacturer": {
+      "rows": 65168,
+      "pct_of_raw": 92.03
+    },
+    "eligible_model": {
+      "rows": 65004,
+      "pct_of_raw": 91.8
+    },
+    "eligible_technology": {
+      "rows": 64625,
+      "pct_of_raw": 91.27
+    },
+    "eligible_vintage": {
+      "rows": 70195,
+      "pct_of_raw": 99.13
+    },
+    "eligible_geography": {
+      "rows": 70808,
+      "pct_of_raw": 100.0
+    }
+  },
+  "known_capacity_mw": 128273.76,
+  "capacity_coverage_pct": 92.26,
+  "manufacturer_labels_original": 63,
+  "manufacturer_labels_standard": 62,
+  "manufacturer_labels_family_name_based": 60,
+  "model_labels_original": 315,
+  "model_labels_standard": 299,
+  "unknown_model_label_rows": 27,
+  "eia_match_status": {
+    "matched": 62250,
+    "missing_id": 5793,
+    "unmatched_id": 2765
+  },
+  "eia_state_mismatches": 139,
+  "geometry_rsa_inconsistent_rows": 8,
+  "geometry_ttlh_inconsistent_rows": 128,
+  "plant_reference_rows": 10569,
+  "plant_reference_years": [
+    2020
+  ],
+  "validation_checks": {
+    "all_raw_rows_preserved": true,
+    "case_id_unique": true,
+    "case_id_complete": true,
+    "case_ids_match_raw": true,
+    "core_complete_equals_supplied_clean": true,
+    "supplied_clean_count_matches": true,
+    "eia_status_covers_all_rows": true,
+    "capacity_mw_consistent": true
+  }
+}
